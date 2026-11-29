@@ -1534,5 +1534,13 @@
         "artist": "Mgła",
         "album": "Traitors to the Human Cause",
         "image": "music-traitors-to-the-human-cause_mgla.jpg"
+    },
+    {
+        "date": "2026-11-29",
+        "type": "music",
+        "rym": "https://rateyourmusic.com/release/album/stan-getz-and-joao-gilberto-featuring-antonio-carlos-jobim/getz-gilberto/",
+        "artist": "Stan Getz & João Gilberto",
+        "album": "Getz / Gilberto",
+        "image": "music-getz-gilberto_stan-getz-&-joao-gilberto.jpg"
     }
 ]
