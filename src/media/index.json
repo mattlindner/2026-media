@@ -1550,5 +1550,13 @@
         "title": "Trainspotting",
         "director": "Danny Boyle",
         "image": "film-trainspotting.jpg"
+    },
+    {
+        "date": "2026-12-02",
+        "type": "music",
+        "rym": "https://rateyourmusic.com/release/album/chico-buarque/construcao-3/",
+        "artist": "Chico Buarque",
+        "album": "Construção",
+        "image": "music-construcao_chico-buarque.jpg"
     }
 ]
