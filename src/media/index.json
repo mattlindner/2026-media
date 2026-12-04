@@ -1558,5 +1558,13 @@
         "artist": "Chico Buarque",
         "album": "Construção",
         "image": "music-construcao_chico-buarque.jpg"
+    },
+    {
+        "date": "2026-12-04",
+        "type": "music",
+        "rym": "https://rateyourmusic.com/release/album/trooper-salute/%E5%8F%8B%E9%81%94%E3%81%8C%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F/",
+        "artist": "Trooper Salute",
+        "album": "友達がいました (Tomodachi ga imashita)",
+        "image": "music-友達がいました-(tomodachi-ga-imashita)_trooper-salute.jpg"
     }
 ]
