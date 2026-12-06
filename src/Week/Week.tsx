@@ -1,4 +1,4 @@
-import { useContext, useMemo } from "react"
+import { Fragment, useContext, useMemo } from "react"
 import type { Media } from "../media"
 import { getMediaLabels } from "../util/mediaLabels"
 import { ScreenContext } from "../util/screenContext"
@@ -39,10 +39,9 @@ const Week = ({ week, groupedMedia, setSelectedMedia }: WeekProps) => {
 				{media.map((m) => {
 					const { titleLabel, title, subtitleLabel, subtitle } = getMediaLabels(m)
 					return (
-						<>
+						<Fragment key={m.rym}>
 							<hr />
 							<img
-								key={m.rym}
 								src={`/2026-media/${m.image}`}
 								alt={title}
 								onClick={() => {
@@ -63,7 +62,7 @@ const Week = ({ week, groupedMedia, setSelectedMedia }: WeekProps) => {
 									</div>
 								</div>
 							)}
-						</>
+						</Fragment>
 					)
 				})}
 			</div>
