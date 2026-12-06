@@ -1566,5 +1566,13 @@
         "artist": "Trooper Salute",
         "album": "友達がいました (Tomodachi ga imashita)",
         "image": "music-友達がいました-(tomodachi-ga-imashita)_trooper-salute.jpg"
+    },
+    {
+        "date": "2026-12-06",
+        "type": "music",
+        "rym": "https://rateyourmusic.com/release/album/paramore/paramore/",
+        "artist": "Paramore",
+        "album": "Paramore",
+        "image": "music-paramore_paramore.jpg"
     }
 ]
