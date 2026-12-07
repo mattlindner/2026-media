@@ -1574,5 +1574,13 @@
         "artist": "Paramore",
         "album": "Paramore",
         "image": "music-paramore_paramore.jpg"
+    },
+    {
+        "date": "2026-12-06",
+        "type": "film",
+        "rym": "https://rateyourmusic.com/film/%D1%81%D1%82%D0%B0%D0%BB%D0%BA%D0%B5%D1%80/",
+        "title": "Сталкер (Stalker)",
+        "director": "Андрей Тарковский (Andrei Tarkovsky)",
+        "image": "film-сталкер-(stalker).jpg"
     }
 ]
