@@ -1590,5 +1590,13 @@
         "artist": "Эдуард Артемьев (Eduard Artemyev)",
         "album": "Solaris, The Mirror, Stalker: Music From Motion Pictures",
         "image": "music-solaris,-the-mirror,-stalker-music-from-motion-pictures_эдуард-артемьев-(eduard-artemyev).jpg"
+    },
+    {
+        "date": "2026-12-11",
+        "type": "music",
+        "rym": "https://rateyourmusic.com/release/album/minenwerfer/alpenpasse/",
+        "artist": "Minenwerfer",
+        "album": "Alpenpässe",
+        "image": "music-alpenpasse_minenwerfer.jpg"
     }
 ]
