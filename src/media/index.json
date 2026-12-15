@@ -1598,5 +1598,13 @@
         "artist": "Minenwerfer",
         "album": "Alpenpässe",
         "image": "music-alpenpasse_minenwerfer.jpg"
+    },
+    {
+        "date": "2026-12-15",
+        "type": "music",
+        "rym": "https://rateyourmusic.com/release/album/invisible/durazno-sangrando/",
+        "artist": "Invisible",
+        "album": "Durazno sangrando",
+        "image": "music-durazno-sangrando_invisible.jpg"
     }
 ]
