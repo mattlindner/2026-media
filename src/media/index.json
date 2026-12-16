@@ -1606,5 +1606,13 @@
         "artist": "Invisible",
         "album": "Durazno sangrando",
         "image": "music-durazno-sangrando_invisible.jpg"
+    },
+    {
+        "date": "2026-12-16",
+        "type": "music",
+        "rym": "https://rateyourmusic.com/release/album/natalia-lafourcade/de-todas-las-flores/",
+        "artist": "Natalia Lafourcade",
+        "album": "De todas las flores",
+        "image": "music-de-todas-las-flores_natalia-lafourcade.jpg"
     }
 ]
