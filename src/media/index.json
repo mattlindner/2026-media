@@ -1614,5 +1614,13 @@
         "artist": "Natalia Lafourcade",
         "album": "De todas las flores",
         "image": "music-de-todas-las-flores_natalia-lafourcade.jpg"
+    },
+    {
+        "date": "2026-12-17",
+        "type": "film",
+        "rym": "https://rateyourmusic.com/film/dune-part-three/",
+        "title": "Dune: Part 3",
+        "director": "Denis Villeneuve",
+        "image": "film-dune-part-3.jpg"
     }
 ]
