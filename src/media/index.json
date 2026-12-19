@@ -1622,5 +1622,13 @@
         "title": "Dune: Part 3",
         "director": "Denis Villeneuve",
         "image": "film-dune-part-3.jpg"
+    },
+    {
+        "date": "2026-12-19",
+        "type": "music",
+        "rym": "https://rateyourmusic.com/release/album/patricio-rey-y-sus-redonditos-de-ricota/_bang-bang-estas-liquidado/",
+        "artist": "Patricio Rey y Sus Redonditos de Ricota",
+        "album": "¡Bang! ¡Bang!!... Estás liquidado",
+        "image": "music-¡bang!-¡bang!!-estas-liquidado_patricio-rey-y-sus-redonditos-de-ricota.jpg"
     }
 ]
