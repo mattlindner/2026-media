@@ -1630,5 +1630,13 @@
         "artist": "Patricio Rey y Sus Redonditos de Ricota",
         "album": "¡Bang! ¡Bang!!... Estás liquidado",
         "image": "music-¡bang!-¡bang!!-estas-liquidado_patricio-rey-y-sus-redonditos-de-ricota.jpg"
+    },
+    {
+        "date": "2026-12-22",
+        "type": "music",
+        "rym": "https://rateyourmusic.com/release/album/los-jaivas/los-jaivas-el-indio/",
+        "artist": "Los Jaivas",
+        "album": "Los Jaivas (El Indio)",
+        "image": "music-los-jaivas-(el-indio)_los-jaivas.jpg"
     }
 ]
