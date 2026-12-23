@@ -1638,5 +1638,13 @@
         "artist": "Los Jaivas",
         "album": "Los Jaivas (El Indio)",
         "image": "music-los-jaivas-(el-indio)_los-jaivas.jpg"
+    },
+    {
+        "date": "2026-12-23",
+        "type": "music",
+        "rym": "https://rateyourmusic.com/release/album/pink-floyd/pulse/",
+        "artist": "Pink Floyd",
+        "album": "Pulse",
+        "image": "music-pulse_pink-floyd.jpg"
     }
 ]
