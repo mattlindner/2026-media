@@ -1646,5 +1646,13 @@
         "artist": "Pink Floyd",
         "album": "Pulse",
         "image": "music-pulse_pink-floyd.jpg"
+    },
+    {
+        "date": "2026-12-23",
+        "type": "film",
+        "rym": "https://rateyourmusic.com/film/its-a-wonderful-life/",
+        "title": "It's a Wonderful Life",
+        "director": "Frank Capra",
+        "image": "film-it's-a-wonderful-life.jpg"
     }
 ]
