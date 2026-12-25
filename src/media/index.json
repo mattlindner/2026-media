@@ -1654,5 +1654,13 @@
         "title": "It's a Wonderful Life",
         "director": "Frank Capra",
         "image": "film-it's-a-wonderful-life.jpg"
+    },
+    {
+        "date": "2026-12-25",
+        "type": "music",
+        "rym": "https://rateyourmusic.com/release/album/by-storm/my-ghosts-go-ghost/",
+        "artist": "By Storm",
+        "album": "My Ghosts Go Ghost",
+        "image": "music-my-ghosts-go-ghost_by-storm.jpg"
     }
 ]
