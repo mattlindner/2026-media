@@ -14,7 +14,8 @@ function getWeeksInYear(year: number): Date[][] {
 	currentWeekEnd.setDate(today.getDate() + (6 - today.getDay()))
 
 	// Don't go past Dec 31 of the given year
-	const yearEnd = year === today.getFullYear() ? currentWeekEnd : new Date(year, 11, 31)
+	const lastDayOfYear = new Date(year, 11, 31)
+	const yearEnd = currentWeekEnd < lastDayOfYear ? currentWeekEnd : lastDayOfYear
 
 	// Find the Sunday on or before Jan 1
 	const calendarStart = new Date(yearStart)
