@@ -1678,5 +1678,13 @@
         "artist": "Silvio Rodríguez",
         "album": "Días y flores",
         "image": "music-dias-y-flores_silvio-rodriguez.jpg"
+    },
+    {
+        "date": "2026-12-28",
+        "type": "film",
+        "rym": "https://rateyourmusic.com/film/star-trek-the-motion-picture/",
+        "title": "Star Trek: The Motion Picture",
+        "director": "Robert Wise",
+        "image": "film-star-trek-the-motion-picture.jpg"
     }
 ]
