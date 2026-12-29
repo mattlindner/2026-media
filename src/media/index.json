@@ -1686,5 +1686,13 @@
         "title": "Star Trek: The Motion Picture",
         "director": "Robert Wise",
         "image": "film-star-trek-the-motion-picture.jpg"
+    },
+    {
+        "date": "2026-12-29",
+        "type": "music",
+        "rym": "https://rateyourmusic.com/release/album/triana/el_patio/",
+        "artist": "Triana",
+        "album": "El patio",
+        "image": "music-el-patio_triana.jpg"
     }
 ]
